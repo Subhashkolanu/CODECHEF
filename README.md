@@ -1,53 +1,38 @@
-<div align="center">
+# CodeChef Solutions
 
-<img src="https://images.weserv.nl/?url=github.com/PushMyCode-HQ.png&w=140&h=140&mask=corners&mrad=28" width="70" height="70" alt="PushMyCode Logo" />
+A personal collection of my **CodeChef problem-solving journey**, featuring solutions to programming challenges that I have solved and submitted on CodeChef.
 
-# Coding Solutions
+This repository is automatically synchronized using the [PushMyCode](https://github.com/PushMyCode-HQ) browser extension, keeping my submitted solutions backed up on GitHub.
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-4-blue?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Streak-1_days-orange?style=for-the-badge)
-![Last Synced](https://img.shields.io/badge/Last_Synced-2026--12--30-green?style=for-the-badge)
+## 👨‍💻 About Me
 
-> 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
+- **Name:** Sai Subhash Kolanu
+- **CodeChef Username:** `vvitucsbt10480`
+- **Primary Language:** Python,C,Java,SQL
+- **Interests:** Competitive Programming, Data Structures & Algorithms, and Problem Solving.
 
-</div>
+*The repository structure and filenames may change as new solutions are synchronized.*
 
----
+## 🎯 Purpose
 
-## 📊 Stats
+- Practice programming and improve problem-solving skills.
+- Strengthen logical thinking and algorithmic concepts.
+- Maintain a record of submitted CodeChef solutions.
+- Track my progress throughout my competitive programming journey.
+- Revisit previous solutions for learning and optimization.
 
-| Difficulty | Solved |
-|:---:|:---:|
-| 🟢 Easy | **3** |
-| 🟡 Medium | **1** |
-| 🔴 Hard | **0** |
-| **Total** | **4** |
+## 🏆 CodeChef Profile
 
-## 🛠️ Languages
+[![CodeChef](https://img.shields.io/badge/CodeChef-Visit%20My%20Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/vvitucsbt10480)
 
-| Language | Solutions |
-|:---:|:---:|
-| Python | **4** |
+Visit my profile to explore my problem-solving activity, achievements, badges, and practice progress.
 
-## 📂 Repository Structure
+## ⚙️ Automatic Synchronization
 
-```
-📦 coding-solutions/
-├── leetcode/
-│   ├── easy/
-│   ├── medium/
-│   └── hard/
-├── hackerrank/
-├── codechef/
-├── codeforces/
-├── codingninjas/
-└── gfg/
-```
+This repository uses **PushMyCode** to automatically synchronize solved problems and submitted code from CodeChef to GitHub.
 
----
+[![PushMyCode](https://img.shields.io/badge/Powered%20by-PushMyCode-blue?style=for-the-badge)](https://github.com/PushMyCode-HQ)
 
-<div align="center">
+**Practice consistently. Think logically. Improve continuously.**
 
-*Last updated: 2026-12-30* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
-
-</div>
+*This repository is a record of my learning journey, one problem at a time.*
